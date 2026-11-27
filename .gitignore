@@ -1,0 +1,5 @@
+.werkzeuge/
+.pip-cache/
+.arbeit/
+__pycache__/
+.DS_Store

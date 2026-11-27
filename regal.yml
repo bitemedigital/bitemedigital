@@ -1,0 +1,37 @@
+[
+  {
+    "name": "ki-start",
+    "zielgruppe": ["Schüler", "Studierende"],
+    "satz": "Dein erster KI-Assistent mit Gedächtnis, Coach und Sparringspartner.",
+    "repo": "ki-start",
+    "veroeffentlicht": true
+  },
+  {
+    "name": "lern-coach",
+    "zielgruppe": ["Schüler"],
+    "satz": "Lerne mit Fragen und Feedback, statt fertige Antworten abzuschreiben.",
+    "repo": "lern-coach",
+    "veroeffentlicht": false
+  },
+  {
+    "name": "ki-team",
+    "zielgruppe": ["Studierende", "Builder"],
+    "satz": "Lass mehrere KI-Kollegen gemeinsam bauen und gegenprüfen.",
+    "repo": "ki-team",
+    "veroeffentlicht": false
+  },
+  {
+    "name": "agenten-werkstatt",
+    "zielgruppe": ["Studierende"],
+    "satz": "Bau deinen eigenen Agenten mit Rolle, Wissen und klaren Grenzen.",
+    "repo": "agenten-werkstatt",
+    "veroeffentlicht": false
+  },
+  {
+    "name": "Demo-Raum Onboarding",
+    "zielgruppe": ["Firmen"],
+    "satz": "Erlebe, wie ein KI-Assistent neue Mitarbeitende beim Einstieg begleitet.",
+    "repo": null,
+    "veroeffentlicht": false
+  }
+]
