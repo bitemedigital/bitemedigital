@@ -1,37 +1,45 @@
-[
+{
+  "stand": "2026-11-27",
+  "pakete": [
   {
     "name": "ki-start",
     "zielgruppe": ["Schüler", "Studierende"],
     "satz": "Dein erster KI-Assistent mit Gedächtnis, Coach und Sparringspartner.",
     "repo": "ki-start",
-    "veroeffentlicht": true
+    "veroeffentlicht": true,
+    "download": "KI-Start-Talents.zip"
   },
   {
     "name": "lern-coach",
     "zielgruppe": ["Schüler"],
     "satz": "Lerne mit Fragen und Feedback, statt fertige Antworten abzuschreiben.",
     "repo": "lern-coach",
-    "veroeffentlicht": false
+    "veroeffentlicht": false,
+    "download": null
   },
   {
     "name": "ki-team",
     "zielgruppe": ["Studierende", "Builder"],
     "satz": "Lass mehrere KI-Kollegen gemeinsam bauen und gegenprüfen.",
     "repo": "ki-team",
-    "veroeffentlicht": false
+    "veroeffentlicht": false,
+    "download": null
   },
   {
     "name": "agenten-werkstatt",
     "zielgruppe": ["Studierende"],
     "satz": "Bau deinen eigenen Agenten mit Rolle, Wissen und klaren Grenzen.",
     "repo": "agenten-werkstatt",
-    "veroeffentlicht": false
+    "veroeffentlicht": false,
+    "download": null
   },
   {
     "name": "Demo-Raum Onboarding",
     "zielgruppe": ["Firmen"],
     "satz": "Erlebe, wie ein KI-Assistent neue Mitarbeitende beim Einstieg begleitet.",
     "repo": null,
-    "veroeffentlicht": false
+    "veroeffentlicht": false,
+    "download": null
   }
-]
+  ]
+}
