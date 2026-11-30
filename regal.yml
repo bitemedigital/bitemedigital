@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-27",
+  "stand": "2026-11-30",
   "pakete": [
   {
     "name": "ki-start",
@@ -30,8 +30,8 @@
     "zielgruppe": ["Studierende"],
     "satz": "Bau deinen eigenen Agenten mit Rolle, Wissen und klaren Grenzen.",
     "repo": "agenten-werkstatt",
-    "veroeffentlicht": false,
-    "download": null
+    "veroeffentlicht": true,
+    "download": "agenten-werkstatt-2.1.zip"
   },
   {
     "name": "Demo-Raum Onboarding",

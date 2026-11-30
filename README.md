@@ -13,7 +13,7 @@ Für Schule, Studium, eigene Projekte und Firmen. Du brauchst kein Vorwissen.
 ### Studierende
 
 - [ki-start: Anleitung](https://github.com/bitemedigital/ki-start) · Dein erster KI-Assistent mit Gedächtnis, Coach und Sparringspartner.
-- [Download für Laptop oder PC](https://github.com/bitemedigital/ki-start/releases/latest/download/KI-Start-Talents.zip) · KI-Start-Talents.zip
+- [agenten-werkstatt: Anleitung](https://github.com/bitemedigital/agenten-werkstatt) · Bau deinen eigenen Agenten mit Rolle, Wissen und klaren Grenzen.
 
 ### Selberbauende
 
@@ -31,7 +31,12 @@ Am Handy? Öffne die Anleitung und wähle dort den Browser-Start mit eigener Not
 2. Am Handy beginnst du mit der Browser-Anleitung. Am Laptop oder PC lädt **Download** die Paket-Datei direkt herunter; entpacke sie vollständig.
 3. Folge der Paket-Anleitung bis zur ersten eigenen Aktion. Du brauchst dafür keine Befehle einzugeben.
 
-Die Inhalte sind kostenlos. Die KI-Dienste haben eigene Zugangsregeln und Nutzungslimits; je nach gewähltem Dienst können Kosten entstehen. Hinweise zu Kosten und Datenschutz stehen in der jeweiligen Paket-Anleitung. [Quellen, Stand 27.11.2026](QUELLEN.md).
+## Alle Pakete
+
+- [ki-start: Anleitung](https://github.com/bitemedigital/ki-start) · [Download: KI-Start-Talents.zip](https://github.com/bitemedigital/ki-start/releases/latest/download/KI-Start-Talents.zip)
+- [agenten-werkstatt: Anleitung](https://github.com/bitemedigital/agenten-werkstatt) · [Download: agenten-werkstatt-2.1.zip](https://github.com/bitemedigital/agenten-werkstatt/releases/latest/download/agenten-werkstatt-2.1.zip)
+
+Die Inhalte sind kostenlos. Die KI-Dienste haben eigene Zugangsregeln und Nutzungslimits; je nach gewähltem Dienst können Kosten entstehen. Hinweise zu Kosten und Datenschutz stehen in der jeweiligen Paket-Anleitung. [Quellen, Stand 30.11.2026](QUELLEN.md).
 
 ## So sieht der Anfang aus
 
